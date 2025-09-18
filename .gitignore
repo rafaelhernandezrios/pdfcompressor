@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.swp
+*.tmp
+*.log
+*.coverage
+.pytest_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Editors/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Builds
+build/
+dist/
+*.spec
+
+# PDFs folder (adjust if your folder name differs)
+pdf/
+PDFs/
+outputs/
+exports/
+
+# Example: ignore any compressed outputs placed here
+# change/remove if you want to track PDFs
+# *.pdf
